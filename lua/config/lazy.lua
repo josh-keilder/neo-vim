@@ -16,4 +16,5 @@ require("lazy").setup({
     spec = { { import = "plugins" } },
     install = { colorscheme = { "github_dark" } },
     change_detection = { notify = false },
+    rocks = { enabled = false },
 })

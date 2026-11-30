@@ -46,4 +46,4 @@ vim.keymap.set("n", "<leader>b3", "<cmd>buffer 3<CR>", { desc = "Go to buffer 3"
 
 -- LSP
 vim.keymap.set("n", "gd", vim.lsp.buf.definition, { desc = "Go to definition" })
-vim.keymap.set("n", "df", vim.diagnostic.open_float, { desc = "Show line diagnostics" })
+vim.keymap.set("n", "<leader>cd", vim.diagnostic.open_float, { desc = "Show line diagnostics" })
