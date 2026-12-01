@@ -28,6 +28,8 @@ return {
                         GitSignsChangedelete = { fg = gitModified },
                         GitSignsDelete = { fg = gitDeleted },
                         GitSignsTopdelete = { fg = gitDeleted },
+                        SnacksIndent = { fg = "#2f363d" },
+                        SnacksIndentScope = { fg = "#444d56" },
                     },
                 },
             })
