@@ -37,6 +37,15 @@ vim.opt.isfname:append("@-@")
 vim.opt.scrolloff = 8
 
 vim.opt.colorcolumn = "0"
+vim.opt.textwidth = 100
+
+vim.api.nvim_create_autocmd("FileType", {
+    desc = "Keep prose lines unwrapped",
+    pattern = { "markdown", "text" },
+    callback = function()
+        vim.opt_local.textwidth = 0
+    end,
+})
 vim.opt.signcolumn = "yes"
 
 vim.opt.mouse = "a"
