@@ -1,4 +1,8 @@
+-- Git may be installed per-user or system-wide depending on the machine; use whichever exists.
 local gitBashPath = vim.fn.expand("$LOCALAPPDATA/Programs/Git/bin/bash.exe")
+if vim.fn.executable(gitBashPath) == 0 then
+    gitBashPath = vim.fn.expand("$ProgramFiles/Git/bin/bash.exe")
+end
 
 return {
     {
