@@ -37,7 +37,18 @@ return {
             },
         },
         opts = {
+            formatters = {
+                pint = {
+                    command = "php",
+                    args = { "vendor/bin/pint", "$FILENAME" },
+                    cwd = function(self, ctx)
+                        return require("conform.util").root_file({ "composer.json" })(self, ctx)
+                    end,
+                    require_cwd = true,
+                },
+            },
             formatters_by_ft = {
+                php = { "pint" },
                 python = { "black" },
                 javascript = { "prettier" },
                 typescript = { "prettier" },
