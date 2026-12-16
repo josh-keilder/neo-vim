@@ -14,7 +14,7 @@ vim.opt.rtp:prepend(lazyPath)
 
 require("lazy").setup({
     spec = { { import = "plugins" } },
-    install = { colorscheme = { "github_dark" } },
+    install = { colorscheme = { "catppuccin-macchiato", "github_dark" } },
     change_detection = { notify = false },
     rocks = { enabled = false },
 })
